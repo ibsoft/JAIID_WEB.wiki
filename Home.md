@@ -10,7 +10,7 @@ Welcome to the JAIID_WEB wiki!
 
 ![Detection Log](https://www.mycyberdevops.com/wp-content/uploads/2023/12/Screenshot_20231208_082046.png)
 
-![Live Camera Feed](https://www.mycyberdevops.com/wp-content/uploads/2023/12/Screenshot_20231208_082008.png)
+
 
 ![Camera Controls](https://www.mycyberdevops.com/wp-content/uploads/2023/12/Screenshot_20231208_082028.png)
 
