@@ -26,6 +26,6 @@ Welcome to the JAIID_WEB wiki!
 
 ![Sample](https://www.mycyberdevops.com/wp-content/uploads/2023/11/detects-sample.png)
 
-![Model](https://www.mycyberdevops.com/wp-content/uploads/2023/11/F1_curve.png)
+![Model](https://www.mycyberdevops.com/wp-content/uploads/2023/12/P_curve.png)
 
 ![Model](https://www.mycyberdevops.com/wp-content/uploads/2023/11/results.png)
